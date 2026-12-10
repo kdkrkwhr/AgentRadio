@@ -48,19 +48,6 @@ This repository contains the code and data to reproduce the experiments of the p
 > **[Coral Code](https://coralcode.dev/)** is the product version of AgentRadio.
 > **New users get $30 in free credit.**
 
-### Following a trial in this fork
-
-```mermaid
-flowchart LR
-    task["SWE-Atlas QnA task"] --> agents["Four agents investigate the repository"]
-    agents -->|"discoveries"| threads["Coral worklog threads"]
-    threads -->|"mentions at step boundaries"| agents
-    agents -->|"reviewed findings"| final["Assembler submits one answer"]
-    final --> judge["Local rubric verifier"]
-```
-
-This is a fork of [Coral-Protocol/AgentRadio](https://github.com/Coral-Protocol/AgentRadio). Trace a full passive-awareness run from the [task fixtures](data/qa) through the [Harbor adapter](multi_agent/coral_multi_agent_passive.py) to the [scorer](verify_local.py).
-
 ### 🏆 One protocol, four agents — +29.8 points over a single agent
 
 | Configuration | What it adds | Task acc. (Opus 4.6) | Task acc. (DeepSeek V4 Pro) |
